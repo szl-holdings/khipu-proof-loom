@@ -1,0 +1,32 @@
+{
+ "artifacts": [
+  ".gitattributes",
+  "LICENSE-OKR.txt",
+  "README.md",
+  "SOURCE.json",
+  "app.py",
+  "assets",
+  "assets/szl-card",
+  "assets/szl-card/mesh-receipts.svg",
+  "assets/szl-card/org-context.svg",
+  "chain.py",
+  "cylindric.py",
+  "falsifier.py",
+  "hjo_certificate_v1.json",
+  "hjo_loom.py",
+  "holo_glb.py",
+  "hypothesis.py",
+  "okr_corpus_v1.json.gz",
+  "okr_khipu.py",
+  "okr_relations_v1.json",
+  "proof_loom.py",
+  "sequence_scout_v1.json"
+ ],
+ "generated_utc": "2026-11-26T23:35:07Z",
+ "head": "b6cc8ccf5916f62288a0e1484ea361e3f9fc1b9d",
+ "kind": "space",
+ "renderer": "device stdlib fibonacci-axon v11",
+ "repo": "SZLHOLDINGS/khipu-proof-loom",
+ "schema": "szl-holo-card/v1.1-ds-sp",
+ "sig_namespace": "file"
+}

@@ -1,0 +1,100 @@
+{
+  "files": [
+    {
+      "dest": "app.py",
+      "sha256": "73c7f356050f833e67a10103b1aa30bfc88595387936e46b95ae240787e01a73",
+      "size": 53399,
+      "source": "spaces/proof-loom/app.py"
+    },
+    {
+      "dest": "README.md",
+      "sha256": "4a538b2149702bea705f70defae75f903a6d047aaf311f205150937d90e4abe3",
+      "size": 6255,
+      "source": "spaces/proof-loom/README.md"
+    },
+    {
+      "dest": "proof_loom.py",
+      "sha256": "8c18f184849addae947d2c8f9efada8c64bcd4476f2364970653e36d25d37daa",
+      "size": 12814,
+      "source": "szl_khipu/proof_loom.py"
+    },
+    {
+      "dest": "hypothesis.py",
+      "sha256": "e0ee2572b8a2a112c734f80dc2ddf8ed98869b5caa2a05b31680def0656b19b7",
+      "size": 10625,
+      "source": "research/rr_discovery/learner.py"
+    },
+    {
+      "dest": "falsifier.py",
+      "sha256": "13c181373319c6c54c345d8ad1879050385036d07b090e82bb3f106b8846f284",
+      "size": 8070,
+      "source": "research/rr_discovery/falsifier.py"
+    },
+    {
+      "dest": "cylindric.py",
+      "sha256": "f2a4dfa48e3070768e4024b1b99741f074efaf32b09ed94f3b0a5c58cd831006",
+      "size": 9341,
+      "source": "research/hjo_profile/cylindric.py"
+    },
+    {
+      "dest": "sequence_scout_v1.json",
+      "sha256": "225ef5d186e8be35968bd59a7af410c16e3d2f9c84376d900e7d660621feb671",
+      "size": 4415,
+      "source": "research/rr_discovery/receipts/sequence_scout_v1.json"
+    },
+    {
+      "dest": "hjo_loom.py",
+      "sha256": "afcf2ece64ddb309376ebddee45d0617614dc33dc74d4cbdf45d58908b0a2edf",
+      "size": 44378,
+      "source": "szl_khipu/hjo_loom.py"
+    },
+    {
+      "dest": "holo_glb.py",
+      "sha256": "573bfa4f67f2af51fd90e0fcbdf80ec9ca5797979a78dd9e1274a978b2be3919",
+      "size": 16750,
+      "source": "szl_khipu/holo_glb.py"
+    },
+    {
+      "dest": "okr_khipu.py",
+      "sha256": "8cd4ba65f10806db9d3c13e9c2aed1ba618d22b4306ec85b4c6091072d1c35f7",
+      "size": 48386,
+      "source": "szl_khipu/okr_khipu.py"
+    },
+    {
+      "dest": "chain.py",
+      "sha256": "ce9ee9ad2a880bae86bcf0244782f52e4ea1d3e207f4ea252776e446427c76cb",
+      "size": 8184,
+      "source": "szl_khipu/chain.py"
+    },
+    {
+      "dest": "hjo_certificate_v1.json",
+      "sha256": "be7ccd5f5186f9da9d01e5d70a9d59132cfad0081caf974120b7dd3b3ab06cab",
+      "size": 29204,
+      "source": "research/hjo_loom/hjo_certificate_v1.json"
+    },
+    {
+      "dest": "okr_corpus_v1.json.gz",
+      "sha256": "6ef204b641826b37c320509952ed4181e93865af20f1cdfefd7516a49cf8ad0d",
+      "size": 892079,
+      "source": "research/okr_corpus/okr_corpus_v1.json.gz"
+    },
+    {
+      "dest": "okr_relations_v1.json",
+      "sha256": "a9f38398359e88819514333c083bdfd9b5880fb2b428847c872630c8b317a038",
+      "size": 370512,
+      "source": "research/okr_corpus/okr_relations_v1.json"
+    },
+    {
+      "dest": "LICENSE-OKR.txt",
+      "sha256": "d1e4a9e519df4207010368c0c0cb5ff3e7b71901a4979c73dd452370397a2d8a",
+      "size": 1083,
+      "source": "research/okr_corpus/LICENSE-OKR.txt"
+    }
+  ],
+  "historical_claim": "NOT_ESTABLISHED",
+  "quality_qualification": "NOT_ASSESSED",
+  "schema": "szl.khipu.proof-loom-publication/v1",
+  "source_commit": "6982af76b006f107f3da7d5d7613ce0f84b809e4",
+  "source_repository": "szl-holdings/szl-khipu",
+  "target_space": "SZLHOLDINGS/khipu-proof-loom"
+}
