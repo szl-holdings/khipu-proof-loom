@@ -10,6 +10,9 @@ Gradio supplies the WebGL viewer; application logic, geometry and UI are Python.
 """
 from __future__ import annotations
 
+# SZL Holographic Space Fabric v2
+from szl_hologram_assets import A11OY_HOLO_CSS, A11OY_HOLO_HEAD, merge_hologram_css, merge_hologram_head
+
 import hashlib
 import html
 import inspect
@@ -790,7 +793,7 @@ THEME = gr.themes.Base(
 with gr.Blocks(
     title='Khipu Proof Loom', analytics_enabled=False,
     delete_cache=(3600, 7200),
-) as demo:
+ css=A11OY_HOLO_CSS, head=A11OY_HOLO_HEAD) as demo:
     gr.HTML(HEADER)
     ledger_state = gr.State(UnifiedReceiptChain())
     with gr.Tabs():
