@@ -2,10 +2,22 @@
 
 Operational GitHub-side source mirror of the Hugging Face Space [SZLHOLDINGS/khipu-proof-loom](https://huggingface.co/spaces/SZLHOLDINGS/khipu-proof-loom), wired by the estate wiring lap on 2026-12-08. This repo carries the Space frontend, backend and Dockerfile so the app builds and runs from GitHub, aligned with the live Space.
 
+## Scope and data boundary
+
+The repository is an operational GitHub-side source mirror carrying the Space frontend, backend and Dockerfile. Clinical status and data-acceptance rules are UNKNOWN: the excerpt establishes no non-clinical or synthetic-only designation and no policy for patient data or PHI.
+
 ## Run it
 
 - ```bash
 docker build -t khipu-proof-loom . && docker run -p 7860:7860 khipu-proof-loom
+## What this is NOT
+
+- It is not a decipherment of khipu narrative and makes no claim about non-numeric khipu content.
+- Its HJO results are finite checks of published theorems; nothing new is proved.
+- It does not replay the AxiomMath/HJO Lean certificate.
+- It asserts no historical link between torus knots and khipu knots.
+- Its provenance-restricted post-hoc check is a stress test, not an independent or prospective replication.
+
 ```
 - Live instance: https://huggingface.co/spaces/SZLHOLDINGS/khipu-proof-loom
 
